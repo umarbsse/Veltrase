@@ -107,11 +107,11 @@ Administrator access is not always required. It may be necessary when Windows do
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/veltrase.git
+git clone https://github.com//veltrase.git
 cd veltrase
 ```
 
-Replace `YOUR-USERNAME` with your GitHub username.
+Replace `` with your GitHub username.
 
 ### 2. Check Python
 
@@ -517,10 +517,10 @@ Without a license, other people generally do not automatically receive permissio
 
 ## Author
 
-Created by **YOUR NAME**.
+Created by **Umer Shahzad**.
 
-- GitHub: `https://github.com/YOUR-USERNAME`
-- Project: `https://github.com/YOUR-USERNAME/veltrase`
+- GitHub: `https://github.com/umarbsse`
+- Project: `https://github.com/umarbsse/veltrase`
 
 Replace the placeholders before publishing.
 
