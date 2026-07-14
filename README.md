@@ -517,7 +517,7 @@ Without a license, other people generally do not automatically receive permissio
 
 ## Author
 
-Created by **Umer Shahzad**.
+Created by **umarbsse**.
 
 - GitHub: `https://github.com/umarbsse`
 - Project: `https://github.com/umarbsse/veltrase`
