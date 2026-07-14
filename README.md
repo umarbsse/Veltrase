@@ -522,8 +522,6 @@ Created by **umarbsse**.
 - GitHub: `https://github.com/umarbsse`
 - Project: `https://github.com/umarbsse/veltrase`
 
-Replace the placeholders before publishing.
-
 ---
 
 ## Acknowledgements
