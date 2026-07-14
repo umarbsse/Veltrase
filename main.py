@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Free Space Overwriter (Windows)
+Veltrase (Windows)
 
 This program lists local fixed/removable Windows drives, lets the user choose
 one, fills most of its currently free space with random data, and then deletes
@@ -32,10 +32,10 @@ import tkinter as tk
 from tkinter import messagebox, simpledialog, ttk
 
 
-APP_TITLE = "Free Space Overwriter"
+APP_TITLE = "Veltrase"
 TEMP_PREFIX = "__free_space_wiper_"
 MARKER_NAME = ".free_space_wiper_marker"
-MARKER_TEXT = "Created by Free Space Overwriter. Safe to remove.\n"
+MARKER_TEXT = "Created by Veltrase. Safe to remove.\n"
 
 MIB = 1024 * 1024
 GIB = 1024 * MIB
@@ -298,7 +298,7 @@ class FreeSpaceOverwriterApp:
 
         title = ttk.Label(
             outer,
-            text="Free Space Overwriter",
+            text="Veltrase",
             font=("Segoe UI", 18, "bold"),
         )
         title.pack(anchor=tk.W)
