@@ -33,8 +33,8 @@ from tkinter import messagebox, simpledialog, ttk
 
 
 APP_TITLE = "Veltrase"
-TEMP_PREFIX = "__free_space_wiper_"
-MARKER_NAME = ".free_space_wiper_marker"
+TEMP_PREFIX = "__veltrase_wiper_"
+MARKER_NAME = ".veltrase_wiper_marker"
 MARKER_TEXT = "Created by Veltrase. Safe to remove.\n"
 
 MIB = 1024 * 1024
