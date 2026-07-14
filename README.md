@@ -507,11 +507,11 @@ By using Veltrase, you accept responsibility for selecting the correct drive, ma
 
 ## License
 
-No license has been selected for this project yet.
+Veltrase is released under the MIT License.
 
-Before publishing the repository for public use or accepting contributions, add a license file and update this section. Common options include MIT, Apache-2.0, GPL-3.0, or a custom license reviewed by a qualified professional.
+You may use, copy, modify, merge, publish, distribute, sublicense, and sell copies of this software, subject to the terms of the license.
 
-Without a license, other people generally do not automatically receive permission to copy, modify, or redistribute the project.
+This software is provided “as is”, without warranty of any kind. See the LICENSE file for the complete license text.
 
 ---
 
