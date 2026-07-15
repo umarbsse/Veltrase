@@ -111,7 +111,6 @@ git clone https://github.com//veltrase.git
 cd veltrase
 ```
 
-Replace `` with your GitHub username.
 
 ### 2. Check Python
 
